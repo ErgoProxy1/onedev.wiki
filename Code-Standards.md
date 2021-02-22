@@ -10,9 +10,9 @@
 
 6- Single-responsibility principle
 
-7- YAGNI principle
+7- Make sure I < 0.3, where I is instability coefficient
 
-8- No duplication
+8- Code must be at understandable. If code is difficult to understand, then you must explain it.
 
 9- No redundant or pointless statements
 
